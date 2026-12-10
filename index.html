@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex | Universo Pokémon</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="logo">
+            <span class="icone-pokebola">◉</span>
+            <div>
+                <h2>Pokédex</h2>
+                <p>Explore o universo Pokémon</p>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#inicio" class="ativo">Início</a>
+            <a href="#categorias">Tipos</a>
+            <a href="#destaques">Pokémon</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="banner" id="inicio">
+            <div class="banner-conteudo">
+                <span class="subtitulo">SEU GUIA DO MUNDO POKÉMON</span>
+                <h1>EXPLORE O UNIVERSO<span>POKÉMON!</span></h1>
+                <p>Descubra criaturas incríveis, conheça seus tipos, habilidades e características. Sua aventura começa aqui!</p>
+                <div class="botoes">
+                    <a href="#categorias" class="botao-principal">Começar exploração ↓</a>
+                    <a href="#destaques" class="botao-secundario">Conhecer Pokémon</a>
+                </div>
+            </div>
+
+            <div class="banner-imagem">
+                <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png" alt="Pikachu" />
+            </div>
+        </section>
+
+        <section class="informacoes">
+            <article class="info-card">
+                <span>🌎</span>
+                <h3>Um mundo para explorar</h3>
+
+                <p>Conheça diferentes espécies e descubra as características de cada Pokémon.</p>
+            </article>
+
+            <article class="info-card">
+                <span>⚡</span>
+                <h3>Dados em tempo real</h3>
+                <p>Informações obtidas diretamente daPokéAPI, com carregamento dinâmico.</p>
+            </article>
+
+            <article class="info-card">
+                <span>📖</span>
+                <h3>Sua própria Pokédex</h3>
+                <p>Explore tipos, imagens e informações sobre diversas criaturas.</p>
+            </article>
+
+        </section>
+        <section class="categorias" id="categorias">
+            <div class="titulo-secao">
+                <h2>Explore os tipos Pokémon</h2>
+                <p>Escolha uma categoria e descubra seus Pokémon favoritos.</p>
+            </div>
+
+            <div class="categorias-container">
+                <article class="categoria eletrico">
+                    <div>
+                        <h3>⚡ Tipo Elétrico</h3>
+                        <p>Pokémon elétricos</p>
+                    </div>
+
+                    <div class="mini-pokemon" id="eletrico"></div>
+                </article>
+
+                <article class="categoria agua">
+                    <div>
+                        <h3>💧 Tipo Água</h3>
+                        <p>Pokémon aquáticos</p>
+                    </div>
+
+                    <div class="mini-pokemon" id="agua"></div>
+                </article>
+
+                <article class="categoria fantasma">
+                    <div>
+                        <h3>👻 Tipo Fantasma</h3>
+                        <p>Pokémon fantasma</p>
+                    </div>
+
+                    <div class="mini-pokemon" id="fantasma"></div>
+                </article>
+
+                <article class="categoria fogo">
+                    <div>
+                        <h3>🔥 Tipo Fogo</h3>
+                        <p>Pokémon de fogo</p>
+                    </div>
+
+                    <div class="mini-pokemon" id="fogo"></div>
+                </article>
+
+                <article class="categoria gelo">
+                    <div>
+                        <h3>❄️ Tipo Gelo</h3>
+                        <p>Pokémon de gelo</p>
+                    </div>
+
+                    <div class="mini-pokemon" id="gelo"></div>
+                </article>
+
+                <article class="categoria fada">
+                    <div>
+                        <h3>✨ Tipo Fada</h3>
+                        <p>Pokémon de fada</p>
+                    </div>
+
+                    <div class="mini-pokemon" id="fada"></div>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Pokédex | Projeto desenvolvido com integração à PokéAPI</p>
+        <p>Dados fornecidos pela PokéAPI RESTful</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
