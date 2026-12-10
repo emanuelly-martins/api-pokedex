@@ -264,7 +264,7 @@ body {
 
 /* ================= POKÉBOLA 3D ABERTA ================= */
 .pb-scene {
-  width: 100%;
+  width: 70%;
   height: 225px;
   position: relative;
   display: flex;
@@ -277,7 +277,7 @@ body {
 .pb-lid {
   position: absolute;
   top: 2px;
-  left: 22px;
+  left: 20px;
   width: 176px;
   height: 112px;
   border-radius: 95px 95px 45px 45px;
@@ -290,7 +290,6 @@ body {
 }
 
 
-/* Interior escuro côncavo da tampa */
 .pb-lid-inner {
   position: absolute;
   bottom: 2px;
@@ -304,7 +303,7 @@ body {
 }
 
 
-/* Botão branco visível no topo da abertura */
+
 .pb-hinge-btn {
   position: absolute;
   top: 44px;
@@ -329,7 +328,7 @@ body {
 }
 
 
-/* Base Inferior Branca/Metálica */
+
 .pb-base {
   position: absolute;
   bottom: 4px;
@@ -347,7 +346,6 @@ body {
 }
 
 
-/* Plataforma interna luminosa com anéis */
 .pb-platform {
   position: absolute;
   top: -4px;
@@ -374,14 +372,13 @@ body {
 }
 
 
-/* ================= AVATAR E FITAS DE NOME ================= */
 .trainer-row {
   position: relative;
   z-index: 5;
   display: flex;
   align-items: center;
   width: 100%;
-  padding-left: 42px;
+  padding-left: 50px;
   margin-top: 22px;
 }
 
@@ -457,7 +454,6 @@ body {
 }
 
 
-/* ================= DESCRIÇÃO E GITHUB ================= */
 .card-details {
   width: 100%;
   text-align: center;
@@ -509,7 +505,6 @@ body {
 }
 
 
-/* ================= PALETA DE CORES POR CARD ================= */
 .trainer-card:nth-child(1),
 .theme-red {
   --c-light: #ff7b7b;
@@ -570,7 +565,6 @@ body {
 }
 
 
-/* ================= RODAPÉ ================= */
 .footer {
   background-color: #111827;
   color: #cbd5e1;
@@ -583,7 +577,6 @@ body {
 }
 
 
-/* ================= RESPONSIVIDADE ================= */
 @media (max-width: 992px) {
   .team-grid {
     grid-template-columns: repeat(2, 1fr);
