@@ -10,7 +10,6 @@ body {
     color: #20243a;
 }
 
-/* ================= HEADER IDÊNTICA À PÁGINA INICIAL ================= */
 .cabecalho {
   background-color: #11162d;
     color: white;
@@ -131,7 +130,6 @@ body {
 }
 
 
-/* ================= FUNDO E DECORAÇÃO ================= */
 .page-wrapper {
   position: relative;
   flex: 1;
@@ -180,7 +178,6 @@ body {
 .ball-left-2  { width: 150px; height: 150px; bottom: 50px; left: -35px; }
 
 
-/* ================= HEADER DA EQUIPE ================= */
 .container {
   max-width: 1200px;
   width: 100%;
@@ -235,7 +232,6 @@ body {
 }
 
 
-/* ================= GRID DOS CARDS ================= */
 .team-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -262,7 +258,6 @@ body {
 }
 
 
-/* ================= POKÉBOLA 3D ABERTA ================= */
 .pb-scene {
   width: 70%;
   height: 225px;
@@ -273,7 +268,6 @@ body {
 }
 
 
-/* Tampa Superior Aberta */
 .pb-lid {
   position: absolute;
   top: 2px;
