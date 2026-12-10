@@ -1,0 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f4f9fc;
+  padding-bottom: 60px; 
+}
+
+.topo {
+  background-color: #161829;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #f8d030;
+  font-size: 20px;
+}
+
+.subtitulo-logo {
+  color: #a0aec0;
+  font-size: 11px;
+  display: block;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.menu a.ativo {
+  background-color: #5bc0eb;
+  color: #161829;
+  font-weight: bold;
+}
+
+.titulo-pagina {
+  text-align: center;
+  margin-top: 30px;
+  margin-bottom: 25px;
+}
+
+.titulo-pagina h1 {
+  color: #2b8cbe;
+  font-size: 28px;
+}
+
+.titulo-pagina p {
+  color: #555555;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.container-cartas {
+  width: 850px;
+  margin: 0 auto 40px auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.carta {
+  width: 250px;
+  background-color: #eef7fc;
+  border: 6px solid #7ec8e3;
+  border-radius: 15px;
+  padding: 12px;
+  text-align: center;
+}
+
+.carta-topo {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  font-size: 13px;
+  color: #1e6091;
+  margin-bottom: 10px;
+}
+
+.carta-imagem {
+  background-color: #cce7f5;
+  border: 2px solid #9ad1ec;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 12px;
+}
+
+.carta-imagem img {
+  width: 125px;
+  height: 125px;
+}
+
+.tipo {
+  display: inline-block;
+  color: white;
+  font-size: 10px;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+}
+
+.gelo {
+  background-color: #63c5da;
+}
+
+.agua {
+  background-color: #3b82f6;
+}
+
+.psiquico {
+  background-color: #ec4899;
+}
+
+.terra {
+  background-color: #b47b44;
+}
+
+.voador {
+  background-color: #8fa8c8;
+}
+
+.info {
+  font-size: 12px;
+  color: #444444;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+
+.status-hp {
+  text-align: left;
+}
+
+
+.texto-hp {
+  font-size: 11px;
+  font-weight: bold;
+  color: #1e6091;
+  margin-bottom: 4px;
+}
+
+
+.barra-fundo {
+  width: 100%;
+  height: 7px;
+  background-color: #d1e5f0;
+  border-radius: 5px;
+}
+
+
+.barra-azul {
+  height: 7px;
+  background-color: #38a3d1;
+  border-radius: 5px;
+}
+
+footer {
+    background-color: #11162d;
+    color: #b9bfd3;
+    text-align: center;
+    padding: 23px;
+    font-size: 12px;
+    line-height: 1.8;
+}
