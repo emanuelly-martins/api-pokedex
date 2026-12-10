@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PokéCards TCG - Elemento Água</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../css/agua.css">
+</head>
+<body>
+
+  <!-- CABEÇALHO -->
+  <header class="header">
+    <div class="logo-container">
+      <div class="pokeball-logo"></div>
+      <div class="logo-titles">
+        <h1>Pokédex</h1>
+        <p>Explore o universo Pokémon</p>
+      </div>
+    </div>
+
+    <nav class="nav-menu">
+      <a href="../index.html">Início</a>
+      <a href="eletrico.html">Elétrico</a>
+      <a href="agua.html" class="active">Água</a>
+      <a href="fantasma.html">Fantasma</a>
+      <a href="fogo.html">Fogo</a>
+      <a href="gelo.html">Gelo</a>
+      <a href="fada.html">Fada</a>
+      <a href="equipe.html">Equipe</a>
+    </nav>
+  </header>
+
+    
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main class="container">
+    <section class="element-header">
+      <h2><i class="fa-solid fa-droplet"></i> ELEMENTO ÁGUA</h2>
+      <p class="subtitle">Cartas Colecionáveis do Tipo Água • Dados em tempo real da PokéAPI</p>
+    </section>
+
+    <!-- GRID DAS 6 CARTAS TCG (PREENCHIDO PELA POKÉAPI) -->
+    <section id="cards-grid" class="cards-grid">
+      <p class="loading-msg">A carregar cartas do Elemento Água da PokéAPI...</p>
+    </section>
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    Projeto Integrador — Curso Técnico em Desenvolvimento de Sistemas | PokéCards TCG © 2026 | PokéAPI RESTful
+  </footer>
+
+<script src="../agua.js"></script>
+<script>
+    const waterPokemonIds = [7, 9, 54, 130, 131, 134];
+
+    async function loadWaterCards() {
+      const grid = document.getElementById('cards-grid');
+
+      try {
+        const requests = waterPokemonIds.map(id =>
+          fetch(`https://pokeapi.co/api/v2/pokemon/${id}`).then(res => res.json())
+        );
+
+        const pokemons = await Promise.all(requests);
+        grid.innerHTML = '';
+
+        pokemons.forEach(pokemon => {
+          const formattedId = `#${String(pokemon.id).padStart(3, '0')}`;
+          const name = pokemon.name.toUpperCase();
+          const hpStat = pokemon.stats.find(s => s.stat.name === 'hp');
+          const hp = hpStat ? hpStat.base_stat : 50;
+
+          const image =
+            pokemon.sprites.other['official-artwork'].front_default ||
+            pokemon.sprites.front_default;
+
+          const heightMeters = (pokemon.height / 10).toFixed(1);
+          const weightKg = (pokemon.weight / 10).toFixed(1);
+
+          const typesHtml = pokemon.types
+            .map(t => `<span class="type-badge type-${t.type.name}">${t.type.name}</span>`)
+            .join('');
+
+          const card = document.createElement('article');
+          card.className = 'tcg-card';
+          card.innerHTML = `
+            <div class="tcg-inner">
+              <div class="tcg-top">
+                <span class="poke-id-name">${formattedId} ${name}</span>
+                <span class="poke-hp">HP ${hp}</span>
+              </div>
+
+              <div class="tcg-art-box">
+                <img src="${image}" alt="${pokemon.name}">
+              </div>
+
+              <div class="tcg-types">
+                ${typesHtml}
+              </div>
+
+              <div class="tcg-stats">
+                Alt: ${heightMeters} m | Peso: ${weightKg} kg
+              </div>
+            </div>
+          `;
+
+          grid.appendChild(card);
+        });
+      } catch (error) {
+        console.error(error);
+        grid.innerHTML = '<p class="loading-msg">Erro ao carregar dados da PokéAPI.</p>';
+      }
+    }
+
+    loadWaterCards();
+  </script>
+</body>
+</html></body>
+</html>
