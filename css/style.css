@@ -278,55 +278,6 @@ nav a:hover, nav a.ativo {
     color: #a34f79;
 }
 
-.destaques {
-    background-color: white;
-}
-
-.pokemon-container {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
-}
-
-.pokemon-card {
-    background-color: #f5f6fa;
-    width: 180px;
-    padding: 18px;
-    border-radius: 13px;
-    text-align: center;
-    transition: 0.3s;
-}
-
-.pokemon-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 5px 15px #00000015;
-}
-
-.pokemon-card img {
-    width: 125px;
-    height: 125px;
-    object-fit: contain;
-}
-
-.pokemon-card h3 {
-    text-transform: capitalize;
-    margin: 10px 0;
-    font-size: 17px;
-}
-
-.pokemon-card p {
-    color: #888;
-    font-size: 12px;
-}
-
-.carregando {
-    text-align: center;
-    width: 100%;
-    color: #777;
-    padding: 20px;
-}
-
 footer {
     background-color: #11162d;
     color: #b9bfd3;
