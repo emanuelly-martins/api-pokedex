@@ -19,25 +19,41 @@ body {
     justify-content: space-between;
 }
 
-
 .logo {
-  color: #f8d030;
-  font-size: 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
 }
 
-.menu a {
-  color: white;
-  text-decoration: none;
-  margin-left: 15px;
-  padding: 6px 12px;
-  border-radius: 6px;
-  font-size: 14px;
+.icone-pokebola {
+    font-size: 38px;
+    color: #ffcc28;
 }
 
+.logo h2 {
+    font-size: 21px;
+}
 
-.menu a.ativo {
-  background-color: #ee6b9e;
-  font-weight: bold;
+.logo p {
+    font-size: 11px;
+    color: #b9bfd3;
+    margin-top: 3px;
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #d8dbea;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover, nav a.ativo {
+    color: #f075a8; 
 }
 
 
@@ -132,14 +148,15 @@ body {
   font-weight: bold;
 }
 
-.site-footer {
-  background-color: #161829;
-  color: #cccccc;
-  text-align: center;
-  padding: 15px;
-  font-size: 12px;
-  position: fixed; /* Fixa o rodapé na tela */
-  bottom: 0;       /* Cola ele bem na borda de baixo */
-  left: 0;         /* Encosta na esquerda */
-  width: 100%;     /* Faz ele atravessar a tela toda */
+footer {
+    background-color: #11162d;
+    color: #b9bfd3;
+    text-align: center;
+    padding: 23px;
+    font-size: 12px;
+    line-height: 1.8;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
 }
