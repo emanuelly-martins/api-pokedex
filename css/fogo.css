@@ -59,8 +59,6 @@ nav a:hover, nav a.ativo {
     color: #ffcc28;
 }
 
-/* TÍTULO */
-
 .page-main {
     flex: 1;
     width: 100%;
@@ -82,8 +80,6 @@ nav a:hover, nav a.ativo {
     font-size: 12px;
 }
 
-/* ÁREA DOS CARDS */
-
 .cards-section {
     width: 95%;
     max-width: 950px;
@@ -91,15 +87,12 @@ nav a:hover, nav a.ativo {
     padding: 10px;
 }
 
-/* ORGANIZAÇÃO DOS CARDS */
 
 .cards-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 18px;
 }
-
-/* CARTA POKÉMON */
 
 .tcg-card {
     width: 100%;
@@ -109,7 +102,6 @@ nav a:hover, nav a.ativo {
     background-color: #f9d7ad;
 }
 
-/* CABEÇALHO DA CARTA */
 
 .card-header {
     display: flex;
@@ -128,7 +120,6 @@ nav a:hover, nav a.ativo {
     color: #512b1c;
 }
 
-/* IMAGEM DO POKÉMON */
 
 .card-image {
     width: 100%;
@@ -144,7 +135,6 @@ nav a:hover, nav a.ativo {
     object-fit: contain;
 }
 
-/* TIPOS DO POKÉMON */
 
 .card-types {
     display: flex;
@@ -171,7 +161,6 @@ nav a:hover, nav a.ativo {
     background-color: #7184bd;
 }
 
-/* INFORMAÇÕES DO POKÉMON */
 
 .card-info {
     padding: 6px;
@@ -181,7 +170,6 @@ nav a:hover, nav a.ativo {
     color: #594238;
 }
 
-/* MENSAGENS */
 
 .loading-message,
 .error-message,

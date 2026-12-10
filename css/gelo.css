@@ -1,169 +1,182 @@
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-  background-color: #f4f9fc;
-  padding-bottom: 60px; 
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f9fc;
+    color: #20243a;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
-.topo {
-  background-color: #161829;
-  padding: 15px 40px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+.cabecalho {
+    background-color: #11162d;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
 
 .logo {
-  color: #f8d030;
-  font-size: 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
 }
 
-.subtitulo-logo {
-  color: #a0aec0;
-  font-size: 11px;
-  display: block;
+.icone-pokebola {
+    font-size: 38px;
+    color: #ffcc28;
 }
 
-.menu a {
-  color: white;
-  text-decoration: none;
-  margin-left: 15px;
-  padding: 6px 12px;
-  border-radius: 6px;
-  font-size: 14px;
+.logo h2 {
+    font-size: 21px;
 }
 
-.menu a.ativo {
-  background-color: #5bc0eb;
-  color: #161829;
-  font-weight: bold;
+.logo p {
+    font-size: 11px;
+    color: #b9bfd3;
+    margin-top: 3px;
 }
 
-.titulo-pagina {
-  text-align: center;
-  margin-top: 30px;
-  margin-bottom: 25px;
+nav {
+    display: flex;
+    gap: 28px;
 }
 
-.titulo-pagina h1 {
-  color: #2b8cbe;
-  font-size: 28px;
+nav a {
+    text-decoration: none;
+    color: #d8dbea;
+    font-size: 14px;
+    transition: 0.3s;
 }
 
-.titulo-pagina p {
-  color: #555555;
-  font-size: 14px;
-  margin-top: 5px;
+nav a:hover,
+nav a.ativo {
+    color: #7ec8e3;
 }
 
+/* Espaço entre o header e as cartas + grade de 3 colunas */
 .container-cartas {
-  width: 850px;
-  margin: 0 auto 40px auto;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 20px;
+    flex: 1;
+    width: 95%;
+    max-width: 950px;
+    margin: 36px auto 32px; /* desgruda do header e do footer */
+    padding: 10px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    align-items: start;
 }
 
 .carta {
-  width: 250px;
-  background-color: #eef7fc;
-  border: 6px solid #7ec8e3;
-  border-radius: 15px;
-  padding: 12px;
-  text-align: center;
+    width: 100%;
+    padding: 10px;
+    border-radius: 12px;
+    background-color: #eef7fc;
+    border: 6px solid #7ec8e3;
 }
 
 .carta-topo {
-  display: flex;
-  justify-content: space-between;
-  font-weight: bold;
-  font-size: 13px;
-  color: #1e6091;
-  margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #512b1c;
 }
 
 .carta-imagem {
-  background-color: #cce7f5;
-  border: 2px solid #9ad1ec;
-  border-radius: 8px;
-  padding: 10px;
-  margin-bottom: 12px;
+    width: 100%;
+    height: 165px;
+    border: 6px solid #7ec8e3;
+    border-radius: 8px;
+    background-color: #fffaf0;
+    margin-bottom: 10px;
+    overflow: hidden;
 }
 
 .carta-imagem img {
-  width: 125px;
-  height: 125px;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Container dos badges de tipo */
+.carta > div:nth-of-type(3) {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin-bottom: 8px;
 }
 
 .tipo {
-  display: inline-block;
-  color: white;
-  font-size: 10px;
-  font-weight: bold;
-  padding: 4px 10px;
-  border-radius: 10px;
-  margin-bottom: 8px;
+    padding: 4px 8px;
+    border-radius: 5px;
+    background-color: #bd5536;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+    text-transform: uppercase;
 }
 
-.gelo {
-  background-color: #63c5da;
+.tipo.agua {
+    background-color: #2c7be5;
 }
 
-.agua {
-  background-color: #3b82f6;
+.tipo.gelo {
+    background-color: #38a3b8;
 }
 
-.psiquico {
-  background-color: #ec4899;
+.tipo.psiquico {
+    background-color: #d9468f;
 }
 
-.terra {
-  background-color: #b47b44;
+.tipo.terra {
+    background-color: #a16b3f;
 }
 
-.voador {
-  background-color: #8fa8c8;
+.tipo.voador {
+    background-color: #7184bd;
 }
 
 .info {
-  font-size: 12px;
-  color: #444444;
-  font-weight: bold;
-  margin-bottom: 10px;
+    padding-top: 6px;
+    border-top: 1px solid #bd542f;
+    text-align: center;
+    font-size: 11px;
+    color: #594238;
+    margin-bottom: 8px;
 }
-
 
 .status-hp {
-  text-align: left;
+    font-size: 11px;
+    color: #512b1c;
 }
-
 
 .texto-hp {
-  font-size: 11px;
-  font-weight: bold;
-  color: #1e6091;
-  margin-bottom: 4px;
+    margin-bottom: 4px;
+    font-weight: bold;
 }
-
 
 .barra-fundo {
-  width: 100%;
-  height: 7px;
-  background-color: #d1e5f0;
-  border-radius: 5px;
+    width: 100%;
+    height: 8px;
+    background-color: #fffaf0;
+    border: 1px solid #bd542f;
+    border-radius: 999px;
+    overflow: hidden;
 }
 
-
 .barra-azul {
-  height: 7px;
-  background-color: #38a3d1;
-  border-radius: 5px;
+    height: 100%;
+    background-color: #2563eb;
+    border-radius: 999px;
 }
 
 footer {
@@ -173,4 +186,31 @@ footer {
     padding: 23px;
     font-size: 12px;
     line-height: 1.8;
+}
+
+/* TABLET */
+@media (max-width: 650px) {
+    .container-cartas {
+        grid-template-columns: repeat(2, 1fr);
+        margin-top: 28px;
+    }
+}
+
+/* CELULAR */
+@media (max-width: 450px) {
+    .container-cartas {
+        grid-template-columns: 1fr;
+        margin-top: 20px;
+    }
+
+    .cabecalho {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
 }
