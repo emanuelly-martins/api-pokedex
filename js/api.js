@@ -5,7 +5,6 @@
 
 const API_BASE = "https://pokeapi.co/api/v2";
 
-
 // ==========================================
 // FUNÇÃO PARA CARREGAR OS POKÉMON POR TIPO
 // ==========================================
@@ -30,18 +29,14 @@ async function carregarCardsPorTipo(tipo, idContainer) {
     `;
 
     try {
-
         // Busca os Pokémon do tipo escolhido
         const respostaTipo = await fetch(
             `${API_BASE}/type/${encodeURIComponent(tipo)}`
         );
-
         if (!respostaTipo.ok) {
             throw new Error("Erro ao buscar o tipo Pokémon.");
         }
-
         const dadosTipo = await respostaTipo.json();
-
         // Seleciona os seis primeiros Pokémon
         const seisPrimeiros = dadosTipo.pokemon.slice(0, 6);
 
@@ -218,7 +213,6 @@ function escaparHTML(valor) {
     })[caractere]);
 
 }
-
 
 // ==========================================
 // INICIALIZAÇÃO DA PÁGINA FOGO
