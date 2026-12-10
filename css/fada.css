@@ -1,0 +1,145 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #fcebf2;
+}
+
+.cabecalho {
+    background-color: #11162d;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.logo {
+  color: #f8d030;
+  font-size: 20px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+
+.menu a.ativo {
+  background-color: #ee6b9e;
+  font-weight: bold;
+}
+
+
+.titulo-pagina {
+  text-align: center;
+  margin-top: 35px;
+  margin-bottom: 30px;
+}
+
+.titulo-pagina h1 {
+  color: #a63468;
+  font-size: 28px;
+}
+
+.titulo-pagina p {
+  color: #555555;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+
+.container-cartas {
+  width: 850px;
+  margin: 0 auto 50px auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+
+.carta {
+  width: 250px;
+  background-color: #fce4ec;
+  border: 8px solid #f075a8; 
+  border-radius: 15px;
+  padding: 12px;
+  text-align: center;
+}
+
+
+.carta-topo {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  font-size: 13px;
+  color: #882352;
+  margin-bottom: 10px;
+}
+
+
+.carta-imagem {
+  background-color: white;
+  border: 2px solid #f5b2cc;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 12px;
+}
+
+.carta-imagem img {
+  width: 130px;
+  height: 130px;
+}
+
+
+.tipo {
+  display: inline-block;
+  color: white;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+}
+
+.fada {
+  background-color: #ee7ca8;
+}
+
+.normal {
+  background-color: #a8a878;
+}
+
+.psiquico {
+  background-color: #f85888;
+}
+
+
+.info {
+  font-size: 12px;
+  color: #555555;
+  font-weight: bold;
+}
+
+.site-footer {
+  background-color: #161829;
+  color: #cccccc;
+  text-align: center;
+  padding: 15px;
+  font-size: 12px;
+  position: fixed; /* Fixa o rodapé na tela */
+  bottom: 0;       /* Cola ele bem na borda de baixo */
+  left: 0;         /* Encosta na esquerda */
+  width: 100%;     /* Faz ele atravessar a tela toda */
+}
