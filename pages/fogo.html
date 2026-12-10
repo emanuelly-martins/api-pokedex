@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Elemento Fogo | PokéCards TCG</title>
+
+    <link rel="stylesheet" href="../css/fogo.css">
+    <script src="../js/api.js" defer></script>
+</head>
+
+<body class="tema-fogo">
+    <header class="cabecalho">
+        <div class="logo">
+            <span class="icone-pokebola">◉</span>
+            <div>
+                <h2>Pokédex</h2>
+                <p>Explore o universo Pokémon</p>
+            </div>
+        </div>
+
+        <nav>
+            <a href="../index.html">Início</a>
+            <a href="eletrico.html">Elétrico</a>
+            <a href="agua.html">Água</a>
+            <a href="fantasma.html">Fantasma</a>
+            <a href="fogo.html" class="ativo">Fogo</a>
+            <a href="gelo.html">Gelo</a>
+            <a href="fada.html">Fada</a>
+            <a href="equipe.html">Equipe</a>
+        </nav>
+    </header>
+
+
+    <main class="page-main">
+
+        <section class="page-heading">
+           <h1 id="page-title">
+                🔥 ELEMENTO FOGO
+            </h1>
+            <p>
+                Cartas Colecionáveis do Tipo Fogo ·
+                Dados em tempo real da PokéAPI
+            </p>
+        </section>
+
+        <section class="cards-section"
+            aria-label="Cartas Pokémon do tipo Fogo">
+
+            <div
+                id="cards-container"
+                class="cards-grid"
+                aria-live="polite"
+                aria-busy="true">
+
+                <p class="loading-message">
+                    🔥 Invocando cartas elementais...
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Pokédex | Projeto desenvolvido com integração à PokéAPI</p>
+        <p>Dados fornecidos pela PokéAPI RESTful</p>
+    </footer>
+</body>
+</html>
