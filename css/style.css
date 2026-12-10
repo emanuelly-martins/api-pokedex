@@ -1,0 +1,392 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f6fa;
+    color: #20243a;
+}
+
+.cabecalho {
+    background-color: #11162d;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.icone-pokebola {
+    font-size: 38px;
+    color: #ffcc28;
+}
+
+.logo h2 {
+    font-size: 21px;
+}
+
+.logo p {
+    font-size: 11px;
+    color: #b9bfd3;
+    margin-top: 3px;
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #d8dbea;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover, nav a.ativo {
+    color: #ffcc28;
+}
+
+.banner {
+    background-color: #171d3d;
+    background-image: url("../assets/img/banner-pokedex.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    min-height: 370px;
+    padding: 65px 12%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.banner-conteudo {
+    max-width: 650px;
+}
+
+.subtitulo {
+    color: #ffcc28;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.banner h1 {
+    font-size: 37px;
+    margin: 18px 0;
+    line-height: 1.2;
+}
+
+.banner h1 span {
+    color: #ffcc28;
+}
+
+.banner-conteudo p {
+    color: #d7d9ec;
+    line-height: 1.7;
+    font-size: 15px;
+    max-width: 550px;
+}
+
+.botoes {
+    display: flex;
+    gap: 14px;
+    margin-top: 27px;
+    flex-wrap: wrap;
+}
+
+.botao-principal, .botao-secundario {
+    padding: 13px 20px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao-principal {
+    background-color: #ffcc28;
+    color: #20243a;
+}
+
+.botao-principal:hover {
+    background-color: #ffe17a;
+}
+
+.botao-secundario {
+    background-color: #ffffff20;
+    color: white;
+    border: 1px solid #ffffff40;
+}
+
+.botao-secundario:hover {
+    background-color: #ffffff35;
+}
+
+.banner-imagem img {
+    width: 260px;
+    max-width: 100%;
+}
+
+.informacoes {
+    display: flex;
+    gap: 20px;
+    padding: 0 10%;
+    margin-top: -35px;
+    position: relative;
+}
+
+.info-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    flex: 1;
+    box-shadow: 0 5px 18px #00000012;
+}
+
+.info-card span {
+    font-size: 27px;
+}
+
+.info-card h3 {
+    font-size: 17px;
+    margin: 12px 0;
+}
+
+.info-card p {
+    font-size: 13px;
+    color: #777d8c;
+    line-height: 1.6;
+}
+
+.categorias, .destaques {
+    padding: 55px 10%;
+}
+
+.titulo-secao {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.titulo-secao h2 {
+    font-size: 23px;
+    margin-bottom: 9px;
+}
+
+.titulo-secao p {
+    font-size: 14px;
+    color: #777d8c;
+}
+
+.categorias-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.categoria {
+    min-width: 210px;
+
+    padding: 20px;
+    border-radius: 12px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border: 2px solid;
+    transition: 0.3s;
+}
+
+.categoria:hover {
+    transform: translateY(-5px);
+}
+
+.categoria h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.categoria p {
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.categoria a {
+    text-decoration: none;
+    background-color: #ffffffb0;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #333;
+}
+
+.mini-pokemon img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.eletrico {
+    background-color: #fff6d8;
+    border-color: #e9c84c;
+    color: #9b7810;
+}
+
+.agua {
+    background-color: #e0f2ff;
+    border-color: #6eb8e2;
+    color: #176b9c;
+}
+
+.fantasma {
+    background-color: #eae4f5;
+    border-color: #a18ac9;
+    color: #66518d;
+}
+
+.fogo {
+    background-color: #ffeadf;
+    border-color: #e89a70;
+    color: #a34a20;
+}
+
+.gelo {
+    background-color: #e0f7f8;
+    border-color: #79cbd0;
+    color: #277e85;
+}
+
+.fada {
+    background-color: #fce5f0;
+    border-color: #e7a4c5;
+    color: #a34f79;
+}
+
+.destaques {
+    background-color: white;
+}
+
+.pokemon-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.pokemon-card {
+    background-color: #f5f6fa;
+    width: 180px;
+    padding: 18px;
+    border-radius: 13px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.pokemon-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 5px 15px #00000015;
+}
+
+.pokemon-card img {
+    width: 125px;
+    height: 125px;
+    object-fit: contain;
+}
+
+.pokemon-card h3 {
+    text-transform: capitalize;
+    margin: 10px 0;
+    font-size: 17px;
+}
+
+.pokemon-card p {
+    color: #888;
+    font-size: 12px;
+}
+
+.carregando {
+    text-align: center;
+    width: 100%;
+    color: #777;
+    padding: 20px;
+}
+
+footer {
+    background-color: #11162d;
+    color: #b9bfd3;
+    text-align: center;
+    padding: 23px;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 750px) {
+
+    .cabecalho {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 45px 8%;
+    }
+
+    .banner h1 {
+        font-size: 29px;
+    }
+
+    .banner-conteudo p {
+        margin: auto;
+    }
+
+    .botoes {
+        justify-content: center;
+    }
+
+    .banner-imagem img {
+        width: 190px;
+        margin-top: 25px;
+    }
+
+    .informacoes {
+        flex-direction: column;
+        padding: 0 8%;
+        margin-top: 25px;
+    }
+
+    .categorias,
+    .destaques {
+        padding: 40px 8%;
+    }
+
+    .categoria {
+        flex: 1 1 100%;
+        min-width: 100%;
+    }
+}
