@@ -1,0 +1,240 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fff5e8;
+    color: #20243a;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.cabecalho {
+    background-color: #11162d;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.icone-pokebola {
+    font-size: 38px;
+    color: #ffcc28;
+}
+
+.logo h2 {
+    font-size: 21px;
+}
+
+.logo p {
+    font-size: 11px;
+    color: #b9bfd3;
+    margin-top: 3px;
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #d8dbea;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover, nav a.ativo {
+    color: #ffcc28;
+}
+
+/* TÍTULO */
+
+.page-main {
+    flex: 1;
+    width: 100%;
+}
+
+.page-heading {
+    padding: 20px;
+    text-align: center;
+}
+
+.page-heading h1 {
+    margin-bottom: 8px;
+    color: #873c22;
+    font-size: 29px;
+}
+
+.page-heading p {
+    color: #594a42;
+    font-size: 12px;
+}
+
+/* ÁREA DOS CARDS */
+
+.cards-section {
+    width: 95%;
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+/* ORGANIZAÇÃO DOS CARDS */
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+/* CARTA POKÉMON */
+
+.tcg-card {
+    width: 100%;
+    padding: 8px;
+    border: 2px solid #bd542f;
+    border-radius: 12px;
+    background-color: #f9d7ad;
+}
+
+/* CABEÇALHO DA CARTA */
+
+.card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 7px;
+}
+
+.card-name {
+    font-size: 13px;
+    color: #512b1c;
+}
+
+.card-hp {
+    font-size: 12px;
+    color: #512b1c;
+}
+
+/* IMAGEM DO POKÉMON */
+
+.card-image {
+    width: 100%;
+    height: 165px;
+    border: 2px solid #bd542f;
+    border-radius: 8px;
+    background-color: #fffaf0;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* TIPOS DO POKÉMON */
+
+.card-types {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin: 8px;
+}
+
+.type-badge {
+    padding: 4px;
+    border-radius: 5px;
+    background-color: #bd5536;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.type-badge.fire {
+    background-color: #d65b32;
+}
+
+.type-badge.flying {
+    background-color: #7184bd;
+}
+
+/* INFORMAÇÕES DO POKÉMON */
+
+.card-info {
+    padding: 6px;
+    border-top: 1px solid #bd542f;
+    text-align: center;
+    font-size: 11px;
+    color: #594238;
+}
+
+/* MENSAGENS */
+
+.loading-message,
+.error-message,
+.empty-message {
+    padding: 20px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.error-message {
+    color: #9e2f20;
+}
+
+footer {
+    background-color: #11162d;
+    color: #b9bfd3;
+    text-align: center;
+    padding: 23px;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* TABLET */
+
+@media (max-width: 650px) {
+
+    .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* CELULAR */
+
+@media (max-width: 450px) {
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .site-header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .main-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .page-heading h1 {
+        font-size: 24px;
+    }
+
+}
