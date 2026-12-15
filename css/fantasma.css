@@ -14,76 +14,50 @@ body {
   min-height: 100vh;
 }
 
-/* CABEÇALHO SUPERIOR */
-header.topo {
-  background-color: #161822;
-  color: #ffffff;
-  padding: 1rem 6%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-bottom: 3px solid #f5b700;
-  flex-wrap: wrap;
-  gap: 1rem;
+.cabecalho {
+    background-color: #11162d;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
 
-section.marca {
-  display: flex;
-  align-items: center;
-  gap: 0.8rem;
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
 }
 
-.icone-logo {
-  background: linear-gradient(135deg, #7b2cbf, #5a189a);
-  border: 2px solid #f5b700;
-  color: #ffffff;
-  width: 38px;
-  height: 38px;
-  border-radius: 8px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.2rem;
+.icone-pokebola {
+    font-size: 38px;
+    color: #ffcc28;
 }
 
-section.marca h1 {
-  font-size: 1.25rem;
-  font-weight: 700;
-  line-height: 1.1;
+.logo h2 {
+    font-size: 21px;
 }
 
-section.marca p {
-  font-size: 0.75rem;
-  color: #a0a4b8;
+.logo p {
+    font-size: 11px;
+    color: #b9bfd3;
+    margin-top: 3px;
 }
 
-nav ul {
-  list-style: none;
-  display: flex;
-  gap: 1.2rem;
-  align-items: center;
-  flex-wrap: wrap;
+nav {
+    display: flex;
+    gap: 28px;
 }
 
 nav a {
-  text-decoration: none;
-  color: #d1d5db;
-  font-size: 0.85rem;
-  font-weight: 500;
-  padding: 0.4rem 0.9rem;
-  border-radius: 6px;
-  transition: 0.2s;
+    text-decoration: none;
+    color: #d8dbea;
+    font-size: 14px;
+    transition: 0.3s;
 }
 
-nav a:hover {
-  color: #ffffff;
-  background-color: rgba(255, 255, 255, 0.08);
-}
-
-nav a.ativo {
-  background-color: #7b2cbf;
-  color: #ffffff;
-  font-weight: 600;
+nav a:hover, nav a.ativo {
+    color: #8a4fff;
 }
 
 /* CONTEÚDO PRINCIPAL */
@@ -266,13 +240,13 @@ progress::-moz-progress-bar {
   border-radius: 999px;
 }
 
-/* RODAPÉ INFERIOR */
-footer.rodape {
-  background-color: #161822;
-  color: #9ca3af;
-  text-align: center;
-  padding: 0.9rem 1rem;
-  font-size: 0.75rem;
+#rodape{
+    background-color: #11162d;
+    color: #b9bfd3;
+    text-align: center;
+    padding: 23px;
+    font-size: 12px;
+    line-height: 1.8;
 }
 
 /* RESPONSIVIDADE */
