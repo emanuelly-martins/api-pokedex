@@ -8,7 +8,7 @@
 
 body {
   background-color: #fefae8;
-  padding-bottom: 60px; 
+  padding-bottom: 60px;
 }
 
 .cabecalho {
@@ -54,30 +54,7 @@ nav a {
 }
 
 nav a:hover, nav a.ativo {
-    color: #f5c731;
-}
-
-
-
-.logo {
-  color: #f8d030;
-  font-size: 20px;
-}
-
-.menu a {
-  color: white;
-  text-decoration: none;
-  margin-left: 15px;
-  padding: 6px 12px;
-  border-radius: 6px;
-  font-size: 14px;
-}
-
-
-.menu a.ativo {
-  background-color: #f4c430;
-  color: #161829;
-  font-weight: bold;
+    color: #ffcc28;
 }
 
 
@@ -165,13 +142,10 @@ nav a:hover, nav a.ativo {
 
 
 footer {
-  background-color: #161829;
-  color: #cccccc;
-  text-align: center;
-  padding: 15px;
-  font-size: 12px;
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  width: 100%;
+    background-color: #11162d;
+    color: #b9bfd3;
+    text-align: center;
+    padding: 23px;
+    font-size: 12px;
+    line-height: 1.8;
 }
