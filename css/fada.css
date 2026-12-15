@@ -53,7 +53,7 @@ nav a {
 }
 
 nav a:hover, nav a.ativo {
-    color: #f075a8; 
+    color: #f075a8;
 }
 
 
@@ -88,7 +88,7 @@ nav a:hover, nav a.ativo {
 .carta {
   width: 250px;
   background-color: #fce4ec;
-  border: 8px solid #f075a8; 
+  border: 8px solid #f075a8;
   border-radius: 15px;
   padding: 12px;
   text-align: center;
@@ -155,8 +155,4 @@ footer {
     padding: 23px;
     font-size: 12px;
     line-height: 1.8;
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    width: 100%;
 }
