@@ -13,67 +13,50 @@ body {
   flex-direction: column;
 }
 
-/* ================= HEADER PADRÃO DO PROJETO ================= */
-.header {
-  background-color: #0e1324;
-  color: #ffffff;
-  padding: 20px 8%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  width: 100%;
-  position: relative;
-  z-index: 20;
+.cabecalho {
+    background-color: #11162d;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
 
-.logo-container {
-  display: flex;
-  align-items: center;
-  gap: 14px;
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
 }
 
-.pokeball-logo {
-  width: 34px;
-  height: 34px;
-  background-color: #facc15;
-  border-radius: 50%;
-  border: 3px solid #0e1324;
-  box-shadow: 0 0 0 3px #facc15;
-  flex-shrink: 0;
+.icone-pokebola {
+    font-size: 38px;
+    color: #ffcc28;
 }
 
-.logo-titles h1 {
-  font-size: 1.5rem;
-  font-weight: 700;
-  color: #ffffff;
-  line-height: 1.1;
-  margin: 0;
+.logo h2 {
+    font-size: 21px;
 }
 
-.logo-titles p {
-  font-size: 0.72rem;
-  color: #cbd5e1;
-  margin: 3px 0 0;
+.logo p {
+    font-size: 11px;
+    color: #b9bfd3;
+    margin-top: 3px;
 }
 
-.nav-menu {
-  display: flex;
-  align-items: center;
-  gap: 24px;
+nav {
+    display: flex;
+    gap: 28px;
 }
 
-.nav-menu a {
-  color: #e2e8f0;
-  text-decoration: none;
-  font-size: 0.85rem;
-  font-weight: 400;
-  transition: color 0.2s;
+nav a {
+    text-decoration: none;
+    color: #d8dbea;
+    font-size: 14px;
+    transition: 0.3s;
 }
 
-.nav-menu a:hover,
-.nav-menu a.active {
-  color: #facc15;
-  font-weight: 500;
+nav a:hover, nav a.ativo {
+    color: #0284c7;
 }
 
 @media (max-width: 850px) {
@@ -252,14 +235,13 @@ body {
   margin-top: auto;
 }
 
-/* ================= RODAPÉ ================= */
-.footer {
-  background-color: #111827;
-  color: #cbd5e1;
-  text-align: center;
-  padding: 12px 20px;
-  font-size: 0.72rem;
-  border-top: 3px solid #38bdf8;
+footer {
+    background-color: #11162d;
+    color: #b9bfd3;
+    text-align: center;
+    padding: 23px;
+    font-size: 12px;
+    line-height: 1.8;
 }
 
 /* ================= RESPONSIVIDADE ================= */
